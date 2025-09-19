@@ -145,13 +145,13 @@ npm run test:coverage
 ## 📱 Application Screenshots
 
 ### Home Page
-![Home Page](screenshots/home.png)
+![Home Page](frontend/home.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](frontend/dashboard.png)
 
 ### Admin Panel
-![Admin Panel](screenshots/admin.png)
+![Admin Panel](frontend/admin.png)
 
 ## 🤖 My AI Usage
 
